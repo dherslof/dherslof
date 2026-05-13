@@ -340,18 +340,19 @@ h2::after {
 }
 
 .landing-image {
-    flex: 1;
+    flex: 0 0 auto;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
 .profile-pic {
-    max-width: 100%;
-    height: auto;
+    display: block;
+    width: 380px;
+    height: 500px;
     border-radius: 5px;
     object-fit: cover;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    object-position: center 50%;
     transition: transform var(--transition-speed);
 }
 
